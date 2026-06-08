@@ -46,7 +46,7 @@ public class NotificationController {
     @DeleteMapping("/{id}")
     public String deleteNotification(@PathVariable Long id) {
         notificationService.deleteNotification(id);
-        return "Уведомление удалено";
+        return "Notification deleted";
     }
 
     @GetMapping("/status/{status}")
